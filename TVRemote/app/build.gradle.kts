@@ -34,15 +34,6 @@ android {
     buildFeatures {
         compose = true
     }
-}
-    packaging {
-        resources {
-            excludes += "META-INF/versions/9/OSGI-INF/MANIFEST.MF"
-        }
-    }
-    buildFeatures {
-        compose = true
-    }
 
     packaging {
         resources {
@@ -50,6 +41,7 @@ android {
         }
     }
 }
+
 dependencies {
     val composeBom = platform("androidx.compose:compose-bom:2024.10.01")
     implementation(composeBom)
