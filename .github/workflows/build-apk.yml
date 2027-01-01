@@ -15,9 +15,9 @@ jobs:
         with:
           gradle-version: '8.9'
       - run: gradle assembleDebug --stacktrace
-        working-directory: TVRemote
+        working-directory: TVRemote/TVRemote
       - uses: actions/upload-artifact@v4
         with:
           name: TVRemote-debug-apk
-          path: TVRemote/app/build/outputs/apk/debug/app-debug.apk
+          path: TVRemote/TVRemote/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
